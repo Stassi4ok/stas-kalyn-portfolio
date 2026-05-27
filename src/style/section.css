@@ -1,0 +1,15 @@
+.section-container{
+    background-color:var(--clr-primal);
+    border-radius: 20px;
+    padding: 64px;
+}
+
+.section-container.hero{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+}
+
+.color-second{
+    background-color:var(--clr-second);
+}
+

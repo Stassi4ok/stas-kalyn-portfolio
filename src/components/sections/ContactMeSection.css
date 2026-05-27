@@ -1,0 +1,11 @@
+.contact-form{
+    padding: 16px;
+    background-color: rgba(12, 12, 12, 0.3);
+    border: 1px solid rgba(128, 31, 192, 0.521);
+    border-radius: 20px;
+    font-family: "Roboto", sans-serif;
+}
+
+.input-form{
+    padding: 8px;
+}

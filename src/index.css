@@ -1,0 +1,18 @@
+@import "tailwindcss";
+:root{
+  --clr-with:#f2f5fa;
+  --clr-gray: #b9b9c0;
+  --clr-green:#44C164;
+  --clr-purple:#7851EA;
+  --clr-primal:#01040A;
+  --clr-primal-soft:#070B13;
+  --clr-second:var(--clr-purple);
+
+  --clr-text-primal: var(--clr-with);
+  --clr-text-primal-soft:var(--clr-gray);
+  --clr-text-second:var(--clr-purple);
+}
+
+body{
+  background-color:var(--clr-primal-soft)
+}
