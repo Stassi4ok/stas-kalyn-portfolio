@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { useEffect, useRef,  } from "react";
 import { scrollToSection } from "../../utils/scrollToSection.js";
 import {
   Shield,
@@ -10,8 +11,15 @@ import {
 import "./AboutSection.css";
 
 export default function AboutSection() {
- 
+ const containerRef = useRef(null);
 
+ useEffect(() => {
+    const container = document.querySelector("main");
+
+    if (!container) return;
+
+    containerRef.current = container;
+  })
   return (
     <section className="about-section">
       <div className="about-glow" />
@@ -64,7 +72,7 @@ export default function AboutSection() {
               }}
               whileTap={{ scale: 0.96 }}
               className="about-btn"
-              onClick={() => scrollToSection()}
+              onClick={() => scrollToSection(containerRef.current, "contact")}
             >
               <Rocket />
               Let’s work together

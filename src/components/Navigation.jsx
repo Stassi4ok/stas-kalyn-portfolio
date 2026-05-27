@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { scrollToSection, sections} from "../utils/";
+import { scrollToSection, sections} from "../utils/scrollToSection";
 
 export default function Navigation() {
   const [activeSection, setActiveSection] = useState(0);
