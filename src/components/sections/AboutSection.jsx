@@ -38,7 +38,7 @@ export default function AboutSection() {
             <h1 className="about-title">
               I build <span>modern</span>
               <br />
-              digital experiences.
+              digital experiences
             </h1>
 
             <div className="about-text">

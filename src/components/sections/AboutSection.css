@@ -10,12 +10,12 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 700px;
-  height: 700px;
+  width: 500px;
+  height: 500px;
   transform: translate(-50%, -50%);
   border-radius: 999px;
   background: rgba(139, 92, 246, 0.3);
-  filter: blur(180px);
+  filter: blur(150px);
 }
 
 
@@ -33,12 +33,6 @@
   align-items: center;
 }
 
-.about-label {
-  margin-bottom: 24px;
-  color: #22d3ee;
-  text-transform: uppercase;
-  letter-spacing: 0.35em;
-}
 
 .about-title {
   font-size: 90px;
