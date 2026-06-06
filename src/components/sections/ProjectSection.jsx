@@ -5,11 +5,11 @@ import { Code2, Globe, Layers3, ShieldCheck, Smartphone, Zap } from "lucide-reac
 
 import imgClothingStore from "../../assets/ClothingStore.png";
 import imgEcommerceProject from "../../assets/EcommerceProject.png";
-
+import imgStudentInformationSystem from "../../assets/StudentInformationSystem.png";
 const projects = [
   { title: "Clothing Store", img: imgClothingStore, link:"https://stassi4ok.github.io/Clothing-store/#home" },
   { title: "E-commerce", img: imgEcommerceProject, link:"https://stassi4ok.github.io/e-commerce/"},
-  { title: "E-commerce", img: imgEcommerceProject, link:"https://stassi4ok.github.io/e-commerce/" },
+  { title: "Student System", img: imgStudentInformationSystem, link:"https://stassi4ok.github.io/frontend/" },
 
 ];
 
