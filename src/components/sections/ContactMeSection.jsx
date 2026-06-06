@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 
 
-import ContactForm from "../ContactForm"
+import ContactForm from "./a"
 export default function ContactMeSection() {
    
   return (
