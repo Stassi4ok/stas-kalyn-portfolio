@@ -7,9 +7,9 @@ import imgClothingStore from "../../assets/ClothingStore.png";
 import imgEcommerceProject from "../../assets/EcommerceProject.png";
 import imgStudentInformationSystem from "../../assets/StudentInformationSystem.png";
 const projects = [
-  { title: "Clothing Store", img: imgClothingStore, link:"https://stassi4ok.github.io/Clothing-store/#home" },
-  { title: "E-commerce", img: imgEcommerceProject, link:"https://stassi4ok.github.io/e-commerce/"},
-  { title: "Student System", img: imgStudentInformationSystem, link:"https://stassi4ok.github.io/frontend/" },
+  { title: "Clothing Store", img: imgClothingStore, link:"https://github.com/Stassi4ok/Clothing-store" },
+  { title: "E-commerce", img: imgEcommerceProject, link:"https://github.com/Stassi4ok/e-commerce"},
+  { title: "Student System", img: imgStudentInformationSystem, link:"https://github.com/Stassi4ok/frontend" },
 
 ];
 
