@@ -1,5 +1,5 @@
 import { useState } from "react";
-import CosmicSubmitButton from "../CosmicSubmitButton";
+import CosmicSubmitButton from "./CosmicSubmitButton";
 
 export default function ContactForm() {
   const [form, setForm] = useState({
@@ -57,12 +57,12 @@ export default function ContactForm() {
     const data = await response.json();
 
     if (data.success) {
-      setResult("Form Submitted Successfully 🚀");
+      setResult("Form Submitted Successfully");
       event.target.reset();
       setForm({ name: "", email: "", message: "" });
       setErrors({});
     } else {
-      setResult("Error ❌");
+      setResult("Error");
     }
   };
 

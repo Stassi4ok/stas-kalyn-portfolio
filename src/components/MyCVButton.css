@@ -1,0 +1,41 @@
+.cv-btn {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #8b5cf6,
+    #d148ec
+  );
+
+  color: white;
+  box-shadow: 0 0px 25px rgba(139, 92, 246, 0.35);
+
+  transition: all 0.3s ease;
+}
+
+.cv-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0px 35px rgba(139, 92, 246, 0.45);
+}
+
+.cv-btn:active {
+  transform: translateY(0);
+}
+
+.cv-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.cv-btn:hover svg {
+  transform: rotate(-10deg) scale(1.1);
+}
