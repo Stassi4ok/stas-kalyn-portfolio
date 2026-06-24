@@ -1,16 +1,30 @@
-# React + Vite
+# Stas Kalyn Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a modern one-page portfolio website built with React, Vite, and animation libraries to showcase skills, projects, and contact information.
 
-Currently, two official plugins are available:
+## What’s in the project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- A visually appealing landing page with sections for About, Projects, and Contact
+- Smooth scrolling and snap sections for a polished user experience
+- Animations and interactive elements powered by Framer Motion
+- A dynamic background and 3D elements using Three.js and React Three Fiber
+- A custom button to view CV and a contact form for feedback
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite 8
+- Framer Motion
+- Three.js
+- React Three Fiber / Drei
+- Lenis for smooth scrolling
+- Lucide React for icons
 
-## Expanding the ESLint configuration
+## Author
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Stas Kalyn
+
+## Links
+
+- Deployment: https://stassi4ok.github.io/stas-kalyn-portfolio/
+    
